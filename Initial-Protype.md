@@ -10,7 +10,7 @@
 1. Using the thumbtack, poke a hole in the center of the cardboard circle and 4 equally spaced holes around the perimeter.
 
 <p align="center">
-<img src="https://github.com/DiscoLight/wiki/images/cardboard_cutout.png" width="60%" height="60%"> <br/> 
+<img src="https://github.com/DiscoLight.wiki/images/cardboard_cutout.png" width="60%" height="60%"> <br/> 
 Figure 1: Cardboard Cutout
 </p>  
 
